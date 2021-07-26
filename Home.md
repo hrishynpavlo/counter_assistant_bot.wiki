@@ -1,4 +1,5 @@
-Welcome to the counter_assistant_bot wiki!
+
+## user contract
 
 ```json
 {
@@ -9,10 +10,19 @@ Welcome to the counter_assistant_bot wiki!
   "lastName": "Doe",
   "subscriptionPlan": "free",
   "telegramInfo": {
-    "chatId": "",
-    "userId": "",
-    "userName": "",
-    "chatContext": {}
+    "chatId": 123516,
+    "userId": 412451,
+    "userName": "userName",
+    "chatContext": {
+      "lastCommand": "",
+      "selectedCounterId": "",
+      "createdCounterFlow": {
+        "stage": "",
+        "args": {
+          "name": "counterName"
+        }
+      }
+    }
   },
   "monobankInfo": {
     "accountId": "",
