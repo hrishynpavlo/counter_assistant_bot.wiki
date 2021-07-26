@@ -11,7 +11,7 @@ Welcome to the counter_assistant_bot wiki!
   "telegramInfo": {
     "chatId": "",
     "userId": "",
-    "userName": ""
+    "userName": "",
     "chatContext": {}
   },
   "monobankInfo": {
