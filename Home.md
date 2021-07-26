@@ -8,7 +8,15 @@ Welcome to the counter_assistant_bot wiki!
   "firtsName": "John",
   "lastName": "Doe",
   "subscriptionPlan": "free",
-  "telegramInfo": {},
-  "monobankInfo": {}
+  "telegramInfo": {
+    "chatId": "",
+    "userId": "",
+    "userName": ""
+    "chatContext": {}
+  },
+  "monobankInfo": {
+    "accountId": "",
+    "token": ""
+  }
 }
 ```
