@@ -27,6 +27,9 @@
   "monobankInfo": {
     "accountIds": [""],
     "token": ""
+  },
+  "financialTracker": {
+    "categoryMapping": [object]
   }
 }
 ```
