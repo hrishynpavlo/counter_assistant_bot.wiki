@@ -29,7 +29,9 @@
     "token": ""
   },
   "financialTracker": {
-    "categoryMapping": [object]
+    "categoryMapping": [
+      { "Sport & Hobbies": [ "My Coach" ] }
+    ]
   }
 }
 ```
