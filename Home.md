@@ -25,7 +25,7 @@
     }
   },
   "monobankInfo": {
-    "accountId": "",
+    "accountIds": [""],
     "token": ""
   }
 }
